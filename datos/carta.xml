@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<carta moneda="EUR" idioma="es">
+  <bebida servicio="caliente">
+    <nombre>Espresso</nombre>
+    <descripcion>Corto, intenso y con cuerpo.</descripcion>
+    <precio>2.00</precio>
+  </bebida>
+  <bebida servicio="caliente">
+    <nombre>Cortado</nombre>
+    <descripcion>Espresso con un toque de leche.</descripcion>
+    <precio>2.40</precio>
+  </bebida>
+  <bebida servicio="caliente">
+    <nombre>Café de filtro</nombre>
+    <descripcion>Una taza larga, limpia y aromática.</descripcion>
+    <precio>3.00</precio>
+  </bebida>
+  <bebida servicio="frío">
+    <nombre>Cold brew</nombre>
+    <descripcion>Infusión en frío, servida con hielo.</descripcion>
+    <precio>3.50</precio>
+  </bebida>
+</carta>
