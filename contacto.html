@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Miga y Grano</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="barra">
+    <div class="marco cabecera">
+      <a class="marca" href="index.html">Miga <em>&amp;</em> Grano<span>Café de especialidad</span></a>
+      <nav aria-label="Navegación principal">
+          <a href="index.html">Inicio</a>
+          <a href="guia.html">Guía de café</a>
+          <a href="contacto.html" aria-current="page">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" class="marco">
+<section class="contacto">
+ <div class="presentacion"><p class="ceja">Contacto</p><h1>Hablemos<br>de <em>café.</em></h1><p>¿Dudas entre filtro y espresso? Cuéntanos qué sueles beber y qué te gustaría probar.</p><p class="nota">Formulario de demostración. Los datos se validan en este dispositivo y no se envían.</p></div>
+ <form id="consulta">
+ <h2>Tu consulta</h2><p class="ayuda">Los campos con asterisco son obligatorios.</p>
+ <div class="dos"><label>Nombre *<input name="nombre" autocomplete="given-name" required maxlength="60"></label><label>Correo electrónico *<input type="email" name="correo" autocomplete="email" required></label></div>
+ <label>¿Sobre qué quieres preguntar? *<select name="tema" required><option value="">Selecciona un tema</option><option>La carta</option><option>Métodos de preparación</option><option>Otra consulta</option></select></label>
+ <fieldset><legend>¿Cómo sueles tomarlo?</legend><label><input type="radio" name="preferencia" value="solo"> Solo</label><label><input type="radio" name="preferencia" value="leche"> Con leche</label><label><input type="radio" name="preferencia" value="ambos"> Ambos</label></fieldset>
+ <label>Mensaje *<textarea name="mensaje" rows="4" required minlength="10" maxlength="1200" placeholder="Escribe al menos 10 caracteres"></textarea></label>
+ <label class="check"><input type="checkbox" required> Entiendo que es una demostración local. *</label>
+ <button class="boton" type="submit">Validar consulta →</button><p role="status" id="resultado"></p>
+ </form>
+</section>
+<script src="js/contacto.js" defer></script>
+  </main>
+  <footer><div class="marco pie"><strong>Miga &amp; Grano</strong><small>Proyecto de Lenguaje de Marcas · Alberson Reyes</small><a href="#contenido">Volver arriba ↑</a></div></footer>
+</body>
+</html>
